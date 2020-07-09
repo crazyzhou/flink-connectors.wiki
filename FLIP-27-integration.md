@@ -1,5 +1,5 @@
 ## Background
-Flink 1.11 introduced new Data Source API as part of FLIP-27.
+Flink 1.11 introduced new Data Source API as part of [FLIP-27](https://cwiki.apache.org/confluence/display/FLINK/FLIP-27%3A+Refactor+Source+Interface).
 Here is the API introduction documents. https://ci.apache.org/projects/flink/flink-docs-release-1.11/dev/stream/sources.html
 
 ## Concept mapping
