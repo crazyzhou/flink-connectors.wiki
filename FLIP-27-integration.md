@@ -41,4 +41,5 @@ public class PravegaSplitReader<T> implements SplitReader<EventRead<T>, PravegaS
 ```
 
 We can use the Flink `SingleThreadFetcherManager` as the `SplitFetcherManager`, This fetcher is single threaded and will add all the readers to it.
+
 `RecordEmitter` is actually a function to turn `EventRead<T>` into `T`. We should offer a default implementation for just get the event, but we can also let user to DIY, especially when they want to index with the Pravega metadata. We have similar implementation in https://github.com/pravega/flink-connectors/issues/180
